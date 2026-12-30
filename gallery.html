@@ -1,142 +1,111 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-   <head>
-      <meta charset="utf-8">
-      <title>Gallery</title>
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link rel="stylesheet" href="css/styles.css">
-   </head>
-   <body>
-      <div class="galleryContainer">
-         <h1 class="galleryHeader">
-            <button id="homeLink" type="button" name="button"><a href="index.html"><i class="fa fa-arrow-circle-left" style="font-size:24px">Home</i></a></button>
-            Gallery
-            <button id="gallery" type="button" name="button"><a href="contact.html">Contact<i class="fa fa-arrow-circle-right" style="font-size:24px"></i></a></button>
-         </h1>
-         <div class="container">
-            <img src="images/hiking1.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Lions head</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/hiking2.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Table Mountain</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/hiking3.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Chapmans Peak</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/hiking4.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Cape Point</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/hiking5.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Kirstenbosch</div>
-            </div>
-         </div>
-         <!-- camping section -->
-         <div class="container">
-            <img src="images/camping1.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Secret fall</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/camping2.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Beverlac</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/camping3.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Bondebok National Park</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/camping4.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Driehoek Guest Farm</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/camping5.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Baths National Resort</div>
-            </div>
-         </div>
-         <!-- Fishing images -->
-         <div class="container">
-            <img src="images/fishing1.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">La Lancha</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/fishing2.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Steam X fly-fishing</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/fishing3.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Awesome Charters</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/fishing4.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Witsrand</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/fishing5.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Langebaan</div>
-            </div>
-         </div>
-         <!-- Rock climbing images-->
-         <div class="container">
-            <img src="images/climbing1.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Table Mountain</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/climbing2.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Table Mountain</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/climbing3.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Table Mountain</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/climbing4.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Table Mountain</div>
-            </div>
-         </div>
-         <div class="container">
-            <img src="images/climbing5.jpg" alt="Avatar" class="image" >
-            <div class="overlay">
-               <div class="text">Table Mountain</div>
-            </div>
-         </div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Outdoor Adventures</title>
+  <meta name="description" content="Photos from Cape Town's trails, campsites, fishing spots and crags.">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Outdoor Adventures home">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#1f4a3a"/><path d="M5 25l8-13 4.5 7 2.5-3.5L29 25z" fill="#f6f1e7"/><circle cx="24.5" cy="10.5" r="2.5" fill="#e7a23c"/></svg>
+        Outdoor Adventures
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#hiking">Hiking</a></li>
+          <li><a href="index.html#camping">Camping</a></li>
+          <li><a href="index.html#fishing">Fishing</a></li>
+          <li><a href="index.html#climbing">Climbing</a></li>
+          <li class="divide"><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a class="btn btn-sm" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <span class="eyebrow">Gallery</span>
+        <h1>The scenery, up close</h1>
+        <p>Twenty views from the Cape's trails, campsites, waters and crags. Filter by activity, and tap any photo to open it.</p>
       </div>
-   </body>
+
+      <div class="filters" role="group" aria-label="Filter photos by activity">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span>20</span></button>
+        <button class="chip" type="button" data-filter="hiking" data-activity="hiking" aria-pressed="false">Hiking <span>5</span></button>
+        <button class="chip" type="button" data-filter="camping" data-activity="camping" aria-pressed="false">Camping <span>5</span></button>
+        <button class="chip" type="button" data-filter="fishing" data-activity="fishing" aria-pressed="false">Fishing <span>5</span></button>
+        <button class="chip" type="button" data-filter="climbing" data-activity="climbing" aria-pressed="false">Climbing <span>5</span></button>
+      </div>
+
+      <ul class="gallery" id="gallery">
+        <li data-cat="hiking"><button class="shot" type="button"><img src="images/hiking1.jpg" width="640" height="375" alt="Lion's Head at full moon, above the city lights"><span class="shot-cap"><small>Hiking</small>Lion's Head</span></button></li>
+        <li data-cat="hiking"><button class="shot" type="button"><img src="images/hiking2.jpg" width="640" height="376" alt="Table Mountain, Skeleton Gorge" loading="lazy"><span class="shot-cap"><small>Hiking</small>Table Mountain</span></button></li>
+        <li data-cat="hiking"><button class="shot" type="button"><img src="images/hiking3.jpg" width="640" height="376" alt="Chapman's Peak" loading="lazy"><span class="shot-cap"><small>Hiking</small>Chapman's Peak</span></button></li>
+        <li data-cat="hiking"><button class="shot" type="button"><img src="images/hiking4.jpg" width="640" height="375" alt="Cape Point" loading="lazy"><span class="shot-cap"><small>Hiking</small>Cape Point</span></button></li>
+        <li data-cat="hiking"><button class="shot" type="button"><img src="images/hiking5.jpg" width="640" height="376" alt="Kirstenbosch" loading="lazy"><span class="shot-cap"><small>Hiking</small>Kirstenbosch</span></button></li>
+
+        <li data-cat="camping"><button class="shot" type="button"><img src="images/camping1.jpg" width="750" height="500" alt="Secret Falls campsite" loading="lazy"><span class="shot-cap"><small>Camping</small>Secret Falls</span></button></li>
+        <li data-cat="camping"><button class="shot" type="button"><img src="images/camping2.jpg" width="750" height="500" alt="Beaverlac campsite" loading="lazy"><span class="shot-cap"><small>Camping</small>Beaverlac</span></button></li>
+        <li data-cat="camping"><button class="shot" type="button"><img src="images/camping3.jpg" width="750" height="500" alt="A still pool beneath the Cederberg mountains at Driehoek" loading="lazy"><span class="shot-cap"><small>Camping</small>Driehoek Guest Farm</span></button></li>
+        <li data-cat="camping"><button class="shot" type="button"><img src="images/camping4.jpg" width="750" height="500" alt="Bontebok National Park" loading="lazy"><span class="shot-cap"><small>Camping</small>Bontebok National Park</span></button></li>
+        <li data-cat="camping"><button class="shot" type="button"><img src="images/camping5.jpg" width="750" height="500" alt="The Baths hot springs resort" loading="lazy"><span class="shot-cap"><small>Camping</small>The Baths Hot Springs</span></button></li>
+
+        <li data-cat="fishing"><button class="shot" type="button"><img src="images/fishing1.jpg" width="500" height="375" alt="La Lancha" loading="lazy"><span class="shot-cap"><small>Fishing</small>La Lancha</span></button></li>
+        <li data-cat="fishing"><button class="shot" type="button"><img src="images/fishing2.jpg" width="650" height="450" alt="A gloved hand holding a fly rod and reel beside a river" loading="lazy"><span class="shot-cap"><small>Fishing</small>StreamX Fly Fishing</span></button></li>
+        <li data-cat="fishing"><button class="shot" type="button"><img src="images/fishing3.jpg" width="650" height="450" alt="Awesome Charters, Struisbaai" loading="lazy"><span class="shot-cap"><small>Fishing</small>Awesome Charters</span></button></li>
+        <li data-cat="fishing"><button class="shot" type="button"><img src="images/fishing4.jpg" width="650" height="450" alt="Witsand" loading="lazy"><span class="shot-cap"><small>Fishing</small>Witsand</span></button></li>
+        <li data-cat="fishing"><button class="shot" type="button"><img src="images/fishing5.jpg" width="650" height="450" alt="Langebaan" loading="lazy"><span class="shot-cap"><small>Fishing</small>Langebaan</span></button></li>
+
+        <li data-cat="climbing"><button class="shot" type="button"><img src="images/climbing1.jpg" width="650" height="450" alt="A child in a helmet on an indoor climbing wall" loading="lazy"><span class="shot-cap"><small>Climbing</small>SA Climbing Academy</span></button></li>
+        <li data-cat="climbing"><button class="shot" type="button"><img src="images/climbing2.jpg" width="650" height="450" alt="Paarl Rock" loading="lazy"><span class="shot-cap"><small>Climbing</small>Paarl Rock</span></button></li>
+        <li data-cat="climbing"><button class="shot" type="button"><img src="images/climbing3.jpg" width="650" height="450" alt="CityRock indoor climbing" loading="lazy"><span class="shot-cap"><small>Climbing</small>CityRock</span></button></li>
+        <li data-cat="climbing"><button class="shot" type="button"><img src="images/climbing4.jpg" width="1280" height="720" alt="A climber on a rock face above a forested valley" loading="lazy"><span class="shot-cap"><small>Climbing</small>Table Mountain</span></button></li>
+        <li data-cat="climbing"><button class="shot" type="button"><img src="images/climbing5.jpg" width="538" height="303" alt="A climber in a green jacket on a sandstone face" loading="lazy"><span class="shot-cap"><small>Climbing</small>Table Mountain sandstone</span></button></li>
+      </ul>
+    </div>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+      <img src="" alt="">
+      <div class="lightbox-bar">
+        <p><span data-caption></span><small data-count></small></p>
+        <div class="lightbox-ctrls">
+          <button class="icon-btn" type="button" data-prev aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="icon-btn" type="button" data-next aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button class="icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#f6f1e7"/><path d="M5 25l8-13 4.5 7 2.5-3.5L29 25z" fill="#1f4a3a"/><circle cx="24.5" cy="10.5" r="2.5" fill="#e7a23c"/></svg>
+        Outdoor Adventures
+      </a>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="legal">Outdoor Adventures © 2018. All rights reserved. Made by Ridhaa Cupido.</p>
+    </div>
+  </footer>
+</body>
 </html>
